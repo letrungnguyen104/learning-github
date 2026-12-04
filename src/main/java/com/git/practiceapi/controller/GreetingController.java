@@ -10,7 +10,7 @@ public class GreetingController {
 
   @GetMapping ("/hello")
   public String hello() {
-    return "Hello from feature/hello-endpoint";
+    return "Hotfix hello message";
   }
   
 }
