@@ -10,7 +10,7 @@ public class GreetingController {
 
   @GetMapping ("/hello")
   public String hello() {
-    return "Hello from feature/hello-endpoint";
+    return "Hello v2 - Team Git Practice";
   }
-  
+
 }
