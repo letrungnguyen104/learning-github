@@ -17,5 +17,10 @@ public class GreetingController {
 	public String bye() {
 		return "Goodbye from feature/bye-endpoint";
 	}
-
+	
+	@GetMapping("/ping")
+    public String ping() {
+        return "pong";
+    }
+	
 }
