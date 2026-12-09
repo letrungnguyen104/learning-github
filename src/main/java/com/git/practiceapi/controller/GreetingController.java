@@ -17,10 +17,15 @@ public class GreetingController {
 	public String bye() {
 		return "Goodbye from feature/bye-endpoint";
 	}
-	
-	@GetMapping("/ping")
+
+	@GetMapping ("/ping")
     public String ping() {
-        return "pong (updated)";
+        return "Pong (updated)";
     }
-	
+
+	@GetMapping ("/health-check")
+	public String deepHealthCheck() {
+		return "Deeping healthcheck";
+	}
+
 }
