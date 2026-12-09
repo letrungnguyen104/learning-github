@@ -8,9 +8,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping ("/api")
 public class GreetingController {
 
-  @GetMapping ("/hello")
-  public String hello() {
-    return "Hello v2 - Team Git Practice (Changed After Review)";
-  }
+	@GetMapping ("/hello")
+	public String hello() {
+		return "Hello v2 - Team Git Practice (Changed After Review)";
+	}
+
+	@GetMapping ("/bye")
+	public String bye() {
+		return "Goodbye from feature/bye-endpoint";
+	}
 
 }
