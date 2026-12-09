@@ -22,5 +22,10 @@ public class GreetingController {
 	public String eat() {
 		return "Eating from feature/test-lab";
 	}
+	
+	@GetMapping("/ping")
+    public String ping() {
+        return "pong";
+    }
 
 }
