@@ -1,6 +1,6 @@
 
 # Git & GitHub Team Workflow
-## Playground — Spring Boot `practice-api`
+## Spring Boot `practice-api`
 
 > **Mục tiêu:** Thực hành quy trình làm việc Git/GitHub theo team trên project Spring Boot `practice-api` (`com.git.practiceapi`).
 >
