@@ -25,7 +25,7 @@ public class GreetingController {
 
 	@GetMapping ("/health-check")
 	public String deepHealthCheck() {
-		return "Deep health check updated directly on main (Dev B)";
+		return "Deep health check v2 from feature branch";
 	}
 
 }
