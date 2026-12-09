@@ -18,4 +18,9 @@ public class GreetingController {
 		return "Goodbye from feature/bye-endpoint";
 	}
 
+	@GetMapping ("/eat")
+	public String eat() {
+		return "Eating from feature/test-lab";
+	}
+
 }
