@@ -20,7 +20,7 @@ public class GreetingController {
 	
 	@GetMapping("/ping")
     public String ping() {
-        return "pong";
+        return "pong (updated)";
     }
 	
 }
