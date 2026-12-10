@@ -13,4 +13,9 @@ public class ResetController {
         return "First reset";
     }
 
+    @GetMapping ("/second")
+    public String second() {
+        return "Second reset";
+    }
+
 }
