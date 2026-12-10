@@ -18,9 +18,4 @@ public class ResetController {
         return "Second reset";
     }
 
-    @GetMapping("/wrong")
-    public String wrong() {
-        return "This endpoint should not be here";
-    }
-
 }
